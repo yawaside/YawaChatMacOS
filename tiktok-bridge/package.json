@@ -9,6 +9,6 @@
     "test:live": "node test.js"
   },
   "dependencies": {
-    "tiktok-live-connector": "^2.5.0"
+    "tiktok-live-connector": "^2.6.0"
   }
 }
